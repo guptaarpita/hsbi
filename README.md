@@ -297,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/guptaarpita/hsbi/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/guptaarpita/hsbi/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/guptaarpita/hsbi/tree/master/0067-add-binary) |
+| [0069-sqrtx](https://github.com/guptaarpita/hsbi/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/guptaarpita/hsbi/tree/master/0070-climbing-stairs) |
 | [0264-ugly-number-ii](https://github.com/guptaarpita/hsbi/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/guptaarpita/hsbi/tree/master/0268-missing-number) |
@@ -333,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/guptaarpita/hsbi/tree/master/0033-search-in-rotated-sorted-array) |
+| [0069-sqrtx](https://github.com/guptaarpita/hsbi/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/guptaarpita/hsbi/tree/master/0268-missing-number) |
 | [1201-ugly-number-iii](https://github.com/guptaarpita/hsbi/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/guptaarpita/hsbi/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -696,4 +698,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/guptaarpita/hsbi/tree/master/1201-ugly-number-iii) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/guptaarpita/hsbi/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
